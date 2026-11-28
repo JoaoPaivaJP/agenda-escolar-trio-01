@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Escolar - Cadastro</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agenda Escolar</h1>
+    </header>
+
+    <main>
+
+        <!-- TELA DE CADASTRO -->
+        <section id="telaCadastro" class="tela">
+            <div class="container">
+                <h2>Criar conta</h2>
+
+                <form id="formCadastro">
+                    <label for="nomeCadastro">Nome</label>
+                    <input type="text" id="nomeCadastro" required>
+
+                    <label for="emailCadastro">E-mail</label>
+                    <input type="email" id="emailCadastro" required>
+
+                    <label for="senhaCadastro">Senha</label>
+                    <input type="password" id="senhaCadastro" required>
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+
+                <p class="link">
+                    Já tem uma conta?
+                    <a href="index.html" id="voltarLogin">Voltar para o login</a>
+                </p>
+
+                <p id="mensagemCadastro" class="mensagem"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/Cadastro.js"></script>
+</body>
+</html>

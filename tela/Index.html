@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Escolar - Login</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agenda Escolar</h1>
+    </header>
+
+    <main>
+
+        <!-- TELA DE LOGIN -->
+        <section id="telaLogin" class="tela">
+            <div class="container">
+                <h2>Entrar</h2>
+
+                <form id="formLogin">
+                    <label for="emailLogin">E-mail</label>
+                    <input type="email" id="emailLogin" required>
+
+                    <label for="senhaLogin">Senha</label>
+                    <input type="password" id="senhaLogin" required>
+
+                    <button type="submit">Entrar</button>
+                </form>
+
+                <p class="link">
+                    Não tem uma conta?
+                    <a href="cadastro.html" id="irCadastro">Criar uma conta</a>
+                </p>
+
+                <p id="mensagemLogin" class="mensagem"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/Login.js"></script>
+</body>
+</html>

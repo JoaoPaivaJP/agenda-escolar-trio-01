@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Escolar - Minhas tarefas</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agenda Escolar</h1>
+    </header>
+
+    <main>
+
+        <!-- TELA DA AGENDA -->
+        <section id="telaAgenda" class="tela">
+
+            <div class="topo-agenda">
+                <h2>Minhas tarefas</h2>
+                <button id="botaoSair" class="botao-sair">Sair</button>
+            </div>
+
+            <div class="conteudo-agenda">
+
+                <!-- FORMULÁRIO DE TAREFAS -->
+                <section class="container formulario">
+                    <h2 id="tituloFormulario">Nova tarefa</h2>
+
+                    <form id="formTarefa">
+                        <label for="tituloTarefa">Título</label>
+                        <input type="text" id="tituloTarefa" required>
+
+                        <label for="tipoTarefa">Tipo</label>
+                        <select id="tipoTarefa" required>
+                            <option value="">Selecione</option>
+                            <option value="Prova">Prova</option>
+                            <option value="Trabalho">Trabalho</option>
+                            <option value="Outra">Outra</option>
+                        </select>
+
+                        <label for="dataTarefa">Data de entrega</label>
+                        <input type="date" id="dataTarefa" required>
+
+                        <label for="descricaoTarefa">Descrição (opcional)</label>
+                        <textarea id="descricaoTarefa" rows="3"></textarea>
+
+                        <label class="lembrete">
+                            <input type="checkbox" id="lembreteTarefa">
+                            Quero um lembrete por e-mail
+                        </label>
+
+                        <button type="submit" id="botaoSalvar">
+                            Salvar tarefa
+                        </button>
+
+                        <button type="button" id="botaoCancelar" class="botao-cancelar escondido">
+                            Cancelar edição
+                        </button>
+                    </form>
+
+                    <p id="mensagemTarefa" class="mensagem"></p>
+                </section>
+
+                <!-- LISTA DE TAREFAS -->
+                <section class="lista-tarefas">
+                    <h2>Minhas tarefas</h2>
+                    <div id="listaTarefas">
+                        <p class="vazio">
+                            Você ainda não tem tarefas cadastradas
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/Agenda.js"></script>
+</body>
+</html>
